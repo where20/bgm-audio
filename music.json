@@ -1,6 +1,16 @@
 {
   "playlist": [
     {
+      "id": "来一份DJ炒饭_20261129",
+      "meme": "来一份DJ炒饭",
+      "date": "2026-11-29",
+      "style": "Pop流行(E流行抒情,男声)",
+      "audio": "music/165_vocal_来一份DJ炒饭_20261129.mp3",
+      "image": "images/165_cover_来一份DJ炒饭_20261129.webp",
+      "lyrics": "lyrics/165_来一份DJ炒饭_20261129.lrc",
+      "seq": 165
+    },
+    {
       "id": "treetree炸鸡_20261128",
       "meme": "treetree炸鸡",
       "date": "2026-11-28",
@@ -1636,8 +1646,8 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-11-28",
-    "totalSongs": 164,
+    "lastUpdated": "2026-11-29",
+    "totalSongs": 165,
     "description": "热梗歌词音乐播放列表 - 每天自动更新",
     "lyricsSynced": true,
     "lyricsStorage": "separate-lrc",
