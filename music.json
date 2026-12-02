@@ -1,6 +1,16 @@
 {
   "playlist": [
     {
+      "id": "手搓_20261202",
+      "meme": "手搓",
+      "date": "2026-12-02",
+      "style": "Rock摇滚(C波浪型,女声)",
+      "audio": "music/168_vocal_手搓_20261202.mp3",
+      "image": "images/168_cover_手搓_20261202.webp",
+      "lyrics": "lyrics/168_手搓_20261202.lrc",
+      "seq": 168
+    },
+    {
       "id": "碧欧三_20261201",
       "meme": "碧欧三",
       "date": "2026-12-01",
@@ -1666,8 +1676,8 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-01",
-    "totalSongs": 167,
+    "lastUpdated": "2026-12-02",
+    "totalSongs": 168,
     "description": "热梗歌词音乐播放列表 - 每天自动更新",
     "lyricsSynced": true,
     "lyricsStorage": "separate-lrc",
