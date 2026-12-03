@@ -1,6 +1,16 @@
 {
   "playlist": [
     {
+      "id": "坏回暖_20261203",
+      "meme": "坏回暖",
+      "date": "2026-12-03",
+      "style": "Indie独立(D渐进型,女声)",
+      "audio": "music/169_vocal_坏回暖_20261203.mp3",
+      "image": "images/169_cover_坏回暖_20261203.webp",
+      "lyrics": "lyrics/169_坏回暖_20261203.lrc",
+      "seq": 169
+    },
+    {
       "id": "手搓_20261202",
       "meme": "手搓",
       "date": "2026-12-02",
@@ -1676,8 +1686,8 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-02",
-    "totalSongs": 168,
+    "lastUpdated": "2026-12-03",
+    "totalSongs": 169,
     "description": "热梗歌词音乐播放列表 - 每天自动更新",
     "lyricsSynced": true,
     "lyricsStorage": "separate-lrc",
