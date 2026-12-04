@@ -1,6 +1,16 @@
 {
   "playlist": [
     {
+      "id": "八步赶蝉_20261204",
+      "meme": "八步赶蝉",
+      "date": "2026-12-04",
+      "style": "City-Pop都市(E流行抒情,女声)",
+      "audio": "music/170_vocal_八步赶蝉_20261204.mp3",
+      "image": "images/170_cover_八步赶蝉_20261204.webp",
+      "lyrics": "lyrics/170_八步赶蝉_20261204.lrc",
+      "seq": 170
+    },
+    {
       "id": "坏回暖_20261203",
       "meme": "坏回暖",
       "date": "2026-12-03",
@@ -1686,8 +1696,8 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-03",
-    "totalSongs": 169,
+    "lastUpdated": "2026-12-04",
+    "totalSongs": 170,
     "description": "热梗歌词音乐播放列表 - 每天自动更新",
     "lyricsSynced": true,
     "lyricsStorage": "separate-lrc",
