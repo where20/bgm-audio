@@ -1,6 +1,16 @@
 {
   "playlist": [
     {
+      "id": "暴力长开_20261205",
+      "meme": "暴力长开",
+      "date": "2026-12-05",
+      "style": "Electronic电子(A慢热型,女声)",
+      "audio": "music/171_vocal_暴力长开_20261205.mp3",
+      "image": "images/171_cover_暴力长开_20261205.webp",
+      "lyrics": "lyrics/171_暴力长开_20261205.lrc",
+      "seq": 171
+    },
+    {
       "id": "八步赶蝉_20261204",
       "meme": "八步赶蝉",
       "date": "2026-12-04",
@@ -1696,8 +1706,8 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-04",
-    "totalSongs": 170,
+    "lastUpdated": "2026-12-05",
+    "totalSongs": 171,
     "description": "热梗歌词音乐播放列表 - 每天自动更新",
     "lyricsSynced": true,
     "lyricsStorage": "separate-lrc",
