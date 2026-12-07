@@ -1,6 +1,16 @@
 {
   "playlist": [
     {
+      "id": "小鸡跳团舞_20261207",
+      "meme": "小鸡跳团舞",
+      "date": "2026-12-07",
+      "style": "Folk-Pop民谣(A慢热型,男声)",
+      "audio": "music/173_vocal_小鸡跳团舞_20261207.mp3",
+      "image": "images/173_cover_小鸡跳团舞_20261207.webp",
+      "lyrics": "lyrics/173_小鸡跳团舞_20261207.lrc",
+      "seq": 173
+    },
+    {
       "id": "大结果_20261206",
       "meme": "大结果",
       "date": "2026-12-06",
@@ -1716,8 +1726,8 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-06",
-    "totalSongs": 172,
+    "lastUpdated": "2026-12-07",
+    "totalSongs": 173,
     "description": "热梗歌词音乐播放列表 - 每天自动更新",
     "lyricsSynced": true,
     "lyricsStorage": "separate-lrc",
