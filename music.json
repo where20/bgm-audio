@@ -1,6 +1,16 @@
 {
   "playlist": [
     {
+      "id": "中式DNA觉醒_20261208",
+      "meme": "中式DNA觉醒",
+      "date": "2026-12-08",
+      "style": "City-Pop都市(B中速型,男声)",
+      "audio": "music/174_vocal_中式DNA觉醒_20261208.mp3",
+      "image": "images/174_cover_中式DNA觉醒_20261208.webp",
+      "lyrics": "lyrics/174_中式DNA觉醒_20261208.lrc",
+      "seq": 174
+    },
+    {
       "id": "小鸡跳团舞_20261207",
       "meme": "小鸡跳团舞",
       "date": "2026-12-07",
@@ -1726,8 +1736,8 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-07",
-    "totalSongs": 173,
+    "lastUpdated": "2026-12-08",
+    "totalSongs": 174,
     "description": "热梗歌词音乐播放列表 - 每天自动更新",
     "lyricsSynced": true,
     "lyricsStorage": "separate-lrc",
