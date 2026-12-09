@@ -1,6 +1,16 @@
 {
   "playlist": [
     {
+      "id": "请看VCR_20261209",
+      "meme": "请看VCR",
+      "date": "2026-12-09",
+      "style": "Electronic电子(E流行抒情,女声)",
+      "audio": "music/175_vocal_请看VCR_20261209.mp3",
+      "image": "images/175_cover_请看VCR_20261209.webp",
+      "lyrics": "lyrics/175_请看VCR_20261209.lrc",
+      "seq": 175
+    },
+    {
       "id": "中式DNA觉醒_20261208",
       "meme": "中式DNA觉醒",
       "date": "2026-12-08",
@@ -1736,8 +1746,8 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-08",
-    "totalSongs": 174,
+    "lastUpdated": "2026-12-09",
+    "totalSongs": 175,
     "description": "热梗歌词音乐播放列表 - 每天自动更新",
     "lyricsSynced": true,
     "lyricsStorage": "separate-lrc",
