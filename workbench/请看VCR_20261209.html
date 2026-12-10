@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>工作台预览 · 请看VCR · 20261209</title>
+<style>
+:root{--bg:#0D1117;--panel:#161B22;--panel2:#21262D;--line:#30363D;
+--fg:#E6EDF3;--dim:#8B949E;--green:#238636;--blue:#1F6FEB;--amber:#D29922;--red:#F85149}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,"PingFang SC","Microsoft YaHei",sans-serif;
+background:linear-gradient(135deg,#0D1117 0%,#161B22 100%);color:var(--fg);line-height:1.65;padding:24px}
+.wrap{max-width:1080px;margin:0 auto}
+a{color:#58A6FF}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.topbar h1{font-size:20px;font-weight:700}
+.back{font-size:13px;padding:7px 12px;border-radius:999px;background:var(--panel2);
+border:1px solid var(--line);text-decoration:none;color:var(--fg)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:18px}
+.card h2{font-size:16px;font-weight:700;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.hero{display:grid;grid-template-columns:240px 1fr;gap:20px;align-items:start}
+@media(max-width:720px){.hero{grid-template-columns:1fr}}
+.hero img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;background:var(--panel2)}
+.title{font-size:24px;font-weight:800;margin-bottom:6px}
+.meta{color:var(--dim);font-size:13px;margin-bottom:12px}
+.pill{display:inline-block;font-size:12px;padding:4px 10px;border-radius:999px;
+background:var(--panel2);border:1px solid var(--line);margin:0 6px 6px 0}
+audio{width:100%;margin-top:8px}
+.videos{display:grid;grid-template-columns:260px 1fr;gap:20px;align-items:start}
+@media(max-width:820px){.videos{grid-template-columns:1fr}}
+video{width:100%;border-radius:12px;background:#000;display:block}
+.vv{max-height:560px}
+.vnote{font-size:12px;color:var(--dim);margin-top:6px}
+.lyrics{max-height:420px;overflow:auto;border:1px solid var(--line);border-radius:12px;background:#0B0F14}
+.lyrics div{padding:7px 14px;font-size:14px;cursor:pointer;border-bottom:1px solid rgba(48,54,61,.45)}
+.lyrics div:hover{background:var(--panel2)}
+.lyrics .t{color:var(--dim);font-size:12px;margin-right:10px;font-variant-numeric:tabular-nums}
+.lyrics .tag{color:#58A6FF;font-size:12px;margin-right:8px}
+.origin{font-size:14px;color:#C9D1D9}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:900px){.grid3{grid-template-columns:1fr}}
+.plat{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:14px}
+.plat h3{font-size:14px;margin-bottom:8px}
+.plat .lbl{font-size:11px;color:var(--dim);text-transform:uppercase;letter-spacing:.04em;margin:10px 0 4px}
+.plat .val{font-size:13px;white-space:pre-wrap;word-break:break-word}
+.plat ol{margin-left:18px;font-size:12px;color:#C9D1D9}
+.copy{font-size:11px;padding:3px 9px;border-radius:6px;border:1px solid var(--line);
+background:var(--panel);color:var(--fg);cursor:pointer;margin-left:6px}
+.kv{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
+.kv div{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.kv .k{font-size:11px;color:var(--dim)}
+.kv .v{font-size:14px;font-weight:600;font-variant-numeric:tabular-nums}
+.ok{color:#3FB950}.bad{color:var(--red)}.warnc{color:var(--amber)}
+.note{font-size:12px;color:var(--dim);margin-top:10px}
+footer{color:var(--dim);font-size:12px;text-align:center;padding:16px 0 8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <h1>🛠 工作台预览 · 请看VCR</h1>
+    <a class="back" href="../index.html">← 返回播放器</a>
+  </div>
+
+  <div class="card">
+    <div class="hero">
+      <div><img src="../images/175_cover_请看VCR_20261209.webp" alt="请看VCR 封面"></div>
+      <div>
+        <div class="title">请看VCR</div>
+        <div class="meta">20261209 · 发布序号 175 · id <code>请看VCR_20261209</code></div>
+        <span class="pill">Electronic电子(E流行抒情,女声)</span>
+        <audio id="mainAudio" controls preload="metadata" src="../music/175_vocal_请看VCR_20261209.mp3"></audio>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>🎬 MV（外链播放，不占站点体积）</h2>
+    <div class="videos">
+        <div>
+          <video class="vv" controls preload="metadata" src="https://cloudimgs.iepose.cn/api/images/hm_%E8%AF%B7%E7%9C%8BVCR_20261209_v916e.mp4"></video>
+          <div class="vnote">竖版 e（主用）· 1080×1920 ·
+          1:50.00 · 3.62 MB</div>
+        </div>
+        <div>
+          <video controls preload="metadata" src="https://cloudimgs.iepose.cn/api/images/hm_%E8%AF%B7%E7%9C%8BVCR_20261209_h.mp4"></video>
+          <div class="vnote">横版（备用）· 1536×672 ·
+          1:50.00 · 5.81 MB</div>
+        </div></div>
+    <div class="kv" style="margin-top:14px"><div><div class="k">竖版 e 时长</div><div class="v">110.0s（原曲 109.85s）</div></div><div><div class="k">竖版 e 末 5 秒电平</div><div class="v">-12.6 dB</div></div><div><div class="k">竖版 e 体积</div><div class="v">8.30 MB</div></div><div><div class="k">横版 时长</div><div class="v">110.0s（原曲 109.85s）</div></div><div><div class="k">横版 末 5 秒电平</div><div class="v">-12.5 dB</div></div><div><div class="k">横版 体积</div><div class="v">5.81 MB</div></div></div>
+  </div>
+
+  <div class="card">
+    <h2>🎤 歌词时间轴 <span class="pill">点一行跳转播放</span></h2>
+    <div class="lyrics"><div onclick="seekTo(0.00)"><span class="t">0:00.00</span><span class="tag">[Intro]</span>请看VCR 我没作案</div><div onclick="seekTo(3.98)"><span class="t">0:03.98</span>监控拍到 我在吃饭</div><div onclick="seekTo(15.06)"><span class="t">0:15.06</span><span class="tag">[Verse]</span>外卖小哥 递来盒饭</div><div onclick="seekTo(18.78)"><span class="t">0:18.78</span>我签收时 手机响电</div><div onclick="seekTo(23.25)"><span class="t">0:23.25</span>同事起哄 说我偷懒</div><div onclick="seekTo(25.53)"><span class="t">0:25.53</span>我摊手笑 真在充电</div><div onclick="seekTo(29.92)"><span class="t">0:29.92</span><span class="tag">[Pre Chorus]</span>电梯口站 保安大叔</div><div onclick="seekTo(32.06)"><span class="t">0:32.06</span>他点头说 别担心啦</div><div onclick="seekTo(34.22)"><span class="t">0:34.22</span>我掏出手机 刷起监控</div><div onclick="seekTo(36.38)"><span class="t">0:36.38</span>回放画面 竟是动画</div><div onclick="seekTo(39.07)"><span class="t">0:39.07</span><span class="tag">[Chorus]</span>请看VCR 我清白无瑕</div><div onclick="seekTo(41.65)"><span class="t">0:41.65</span>走廊尽头 我正拖地呀</div><div onclick="seekTo(44.45)"><span class="t">0:44.45</span>茶水间里 我泡杯奶茶</div><div onclick="seekTo(47.25)"><span class="t">0:47.25</span>全程微笑 没碰过卡</div><div onclick="seekTo(50.85)"><span class="t">0:50.85</span><span class="tag">[Verse]</span>地铁出口 人潮汹涌</div><div onclick="seekTo(53.75)"><span class="t">0:53.75</span>我低头走 避开镜头</div><div onclick="seekTo(56.65)"><span class="t">0:56.65</span>闺蜜发来 消息追问</div><div onclick="seekTo(57.48)"><span class="t">0:57.48</span>我回语音 刚在开会呢</div><div onclick="seekTo(61.45)"><span class="t">1:01.45</span><span class="tag">[Pre Chorus]</span>小区门禁 刷脸通过</div><div onclick="seekTo(63.43)"><span class="t">1:03.43</span>保安记录 写着已归家</div><div onclick="seekTo(65.44)"><span class="t">1:05.44</span>邻居晾衣 滴水到我伞</div><div onclick="seekTo(67.48)"><span class="t">1:07.48</span>我举伞笑 真巧刚到啊</div><div onclick="seekTo(69.82)"><span class="t">1:09.82</span><span class="tag">[Chorus]</span>请看VCR 我路见不平</div><div onclick="seekTo(74.40)"><span class="t">1:14.40</span>斑马线前 我礼让行人</div><div onclick="seekTo(77.10)"><span class="t">1:17.10</span>便利店中 我买关东煮</div><div onclick="seekTo(79.45)"><span class="t">1:19.45</span>全程录像 没插队行</div><div onclick="seekTo(83.40)"><span class="t">1:23.40</span><span class="tag">[Bridge]</span>物业群炸 说我砸窗</div><div onclick="seekTo(85.90)"><span class="t">1:25.90</span>我发视频 猫在爬窗</div><div onclick="seekTo(88.05)"><span class="t">1:28.05</span>真相大白 原是流浪</div><div onclick="seekTo(89.70)"><span class="t">1:29.70</span>我挠头笑 猫爪太脏</div><div onclick="seekTo(91.48)"><span class="t">1:31.48</span><span class="tag">[Outro]</span>请看VCR 我问心无愧</div><div onclick="seekTo(95.85)"><span class="t">1:35.85</span>夜色温柔 我回家入睡</div><div onclick="seekTo(98.65)"><span class="t">1:38.65</span>梦里还在 自证清白</div><div onclick="seekTo(101.35)"><span class="t">1:41.35</span>真累啊但 超级可爱</div></div>
+  </div>
+
+  <div class="card">
+    <h2>📖 这个梗的来历</h2>
+    <div class="origin">出自 12 月 5 日前后刷屏的一条搞笑短剧：面对经理「自助餐超时为什么不赔押金」的质问，顾客只回一句「请看VCR」，随后放出的监控式画面里他逐颗给虾去尾，把一顿饭吃成了精密作业，笑点是「经理第二天通知后厨：上虾要去虾尾」。这条视频在微博一天多播放量就超过 380 万，12 月 6 日话题下已聚集大量翻拍。梗的底色是 10 月底那起自助烤肉店超时全额扣押金的真实争议。</div><div class="note">一句话版（视频号用）：12 月上旬刷屏的搞笑短剧台词，一句「请看VCR」成了万能自证句式。</div>
+  </div>
+
+  <div class="card">
+    <h2>📱 三平台发布清单</h2>
+    <div class="grid3">
+        <div class="plat">
+          <h3>抖音
+            <span class="pill">warmup</span></h3>
+          <div class="lbl">标题 42/55 字
+            <button class="copy" onclick="copyText('t0',this)">复制</button></div>
+          <div class="val" id="t0">请看VCR —— 12 月刷屏的那句「请看VCR」，现在被大家当成万能自证句式在用。</div>
+          <div class="lbl">文案 190/1000 字
+            <button class="copy" onclick="copyText('c0',this)">复制</button></div>
+          <div class="val" id="c0">请看VCR —— 12 月刷屏的那句「请看VCR」，现在被大家当成万能自证句式在用。
+
+自助餐超时被扣押金，一句「请看VCR」把监控画面甩出来，一顿饭吃成了精密作业。
+
+今天的歌把它写成日常：外卖、电梯、地铁、小区门禁……凡是被误会，就请看VCR。
+流派：Electronic电子 · E流行抒情 · 女声
+一句 hook 反复锤，第二次副歌换词
+
+#热梗 #每日一歌 #原创音乐</div>
+          <div class="lbl">发布步骤</div>
+          <ol><li>抖音 App → 左下角「+」→ 选「视频」</li><li>上传竖版 MP4（9:16 / 1080×1920）—— 竖版只有这一版（整图直出·画面零文字），直接传</li><li>标题粘贴下方「标题」字段</li><li>文案粘贴下方「文案」字段（话题标签已在末尾）</li><li>🚫 不添加任何商品 / 不挂小黄车</li><li>✅ 勾选「高级设置 → 作者声明：内容由 AI 生成」（平台强制，不勾会被降权）</li><li>选封面：直接用视频默认帧（横版封面与竖版视频不匹配）</li><li>发布后 30 分钟内回复前 5 条评论（激活二次推荐池）</li></ol>
+          <div class="lbl">建议时间</div>
+          <div class="val">12:30 / 18:30 / 21:00</div>
+        </div>
+        <div class="plat">
+          <h3>视频号
+            <span class="pill">warmup</span></h3>
+          <div class="lbl">标题 5/22 字
+            <button class="copy" onclick="copyText('t1',this)">复制</button></div>
+          <div class="val" id="t1">请看VCR</div>
+          <div class="lbl">文案 220/1000 字
+            <button class="copy" onclick="copyText('c1',this)">复制</button></div>
+          <div class="val" id="c1">请看VCR —— 12 月刷屏的那句「请看VCR」，现在被大家当成万能自证句式在用。
+
+自助餐超时被扣押金，一句「请看VCR」把监控画面甩出来，一顿饭吃成了精密作业。
+
+今天的歌把它写成日常：外卖、电梯、地铁、小区门禁……凡是被误会，就请看VCR。
+流派：Electronic电子 · E流行抒情 · 女声
+一句 hook 反复锤，第二次副歌换词
+
+12 月上旬刷屏的搞笑短剧台词，一句「请看VCR」成了万能自证句式。
+
+#热梗 #原创音乐</div>
+          <div class="lbl">发布步骤</div>
+          <ol><li>微信 → 「发现 → 视频号」→ 右上角「…」→ 创作者中心 → 发表视频</li><li>上传竖版 MP4（9:16 / 1080×1920）—— 竖版只有这一版（整图直出·画面零文字），直接传</li><li>标题粘贴下方「标题」字段（很短，注意 ≤22 字）</li><li>描述粘贴下方「文案」字段</li><li>✅ 勾选「原创声明」+「内容由 AI 生成」声明</li><li>封面：用视频默认帧（或从竖版视频里截一帧）</li><li>挂载音乐：选平台热门音乐会吃到音乐推荐流量</li></ol>
+          <div class="lbl">建议时间</div>
+          <div class="val">07:30 / 12:00 / 20:30</div>
+        </div>
+        <div class="plat">
+          <h3>小红书
+            <span class="pill">warmup</span></h3>
+          <div class="lbl">标题 5/20 字
+            <button class="copy" onclick="copyText('t2',this)">复制</button></div>
+          <div class="val" id="t2">请看VCR</div>
+          <div class="lbl">文案 377/1000 字
+            <button class="copy" onclick="copyText('c2',this)">复制</button></div>
+          <div class="val" id="c2">请看VCR —— 12 月刷屏的那句「请看VCR」，现在被大家当成万能自证句式在用。
+
+自助餐超时被扣押金，一句「请看VCR」把监控画面甩出来，一顿饭吃成了精密作业。
+
+今天的歌把它写成日常：外卖、电梯、地铁、小区门禁……凡是被误会，就请看VCR。
+流派：Electronic电子 · E流行抒情 · 女声
+一句 hook 反复锤，第二次副歌换词
+
+出自 12 月 5 日前后刷屏的一条搞笑短剧：面对经理「自助餐超时为什么不赔押金」的质问，顾客只回一句「请看VCR」，随后放出的监控式画面里他逐颗给虾去尾，把一顿饭吃成了精密作业，笑点是「经理第二天通知后厨：上虾要去虾尾」。这条视频在微博一天多播放量就超过 380 万，12 月 6 日话题下已聚集大量翻拍。梗的底色是 10 月底那起自助烤肉店超时全额扣押金的真实争议。
+
+#热梗 #AI音乐 #原创音乐</div>
+          <div class="lbl">发布步骤</div>
+          <ol><li>小红书 App → 左下角「+」→ 选「视频」</li><li>上传竖版 MP4（9:16 / 1080×1920）—— 竖版只有这一版（整图直出·画面零文字），直接传</li><li>标题粘贴下方「标题」字段（很短，注意 ≤20 字）</li><li>正文粘贴下方「文案」字段（含梗的来历，别删）</li><li>✅ 勾选「内容由 AI 生成」声明（平台强制，不标会被限流）</li><li>封面：用视频默认帧（或单做一张竖版封面图）</li><li>话题标签：正文末尾已带；可再补一个梗的来源关键词（如原曲名）</li><li>发布后 1 小时内回评论区，把「什么意思」的评论顶上来（吃搜索长尾）</li></ol>
+          <div class="lbl">建议时间</div>
+          <div class="val">12:00 / 20:00 / 22:00</div>
+        </div></div>
+  </div>
+
+  <div class="card">
+    <h2>🛡 发布前门禁（阻断）</h2>
+    <span class="pill ok">✅ 通过</span><span class="pill">共 2 轮（第 1 轮 FAIL：G2 尾奏空窗：末句歌词后还有 14.8s 纯音乐（要求 ≤ 10.0s） → 修复后复跑通过）</span><div class="kv" style="margin-top:12px"><div><div class="k">结论</div><div class="v">通过</div></div><div><div class="k">G7 歌词召回率</div><div class="v">0.9066</div></div><div><div class="k">音频时长</div><div class="v">109.85 s</div></div><div><div class="k">正文字数</div><div class="v">323</div></div><div><div class="k">副歌次数</div><div class="v">2</div></div><div><div class="k">重复率</div><div class="v">0.0</div></div><div><div class="k">结尾判定</div><div class="v">OK</div></div><div><div class="k">尾奏空窗</div><div class="v">8.85 s</div></div><div><div class="k">末句时间</div><div class="v">101 s</div></div><div><div class="k">节奏档位</div><div class="v">E</div></div></div>
+  </div>
+
+  <div class="card">
+    <h2>🌐 发布后线上审计（软失败）</h2>
+    <span class="pill ok">FAIL 0</span><span class="pill warnc">WARN 57</span><div class="note">线上审计在发布之后跑，属软失败；WARN 多为历史欠账（无配图 / 同步可疑），不影响本次发布。</div>
+    <div class="kv" style="margin-top:12px"><div><div class="k">线上音频</div><div class="v">200 · 2,198,738 B</div></div><div><div class="k">线上封面</div><div class="v">200 · 85,026 B</div></div><div><div class="k">线上歌词</div><div class="v">200 · 1,327 B</div></div></div>
+  </div>
+
+  <footer>
+    由 make_workbench_page.py 自动生成 · 2026-12-10 10:33:57<br>
+    音频/封面/歌词走站点同源相对路径；MV 走图床外链（发布仓不含 videos/）
+  </footer>
+</div>
+<script>
+function seekTo(t){var a=document.getElementById('mainAudio');
+if(!a)return; a.currentTime=t; a.play();}
+function copyText(id,btn){var el=document.getElementById(id); if(!el)return;
+var txt=el.innerText;
+(navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject())
+ .then(function(){var o=btn.innerText;btn.innerText='已复制';setTimeout(function(){btn.innerText=o},1200);})
+ .catch(function(){var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);
+ ta.select();document.execCommand('copy');document.body.removeChild(ta);
+ var o=btn.innerText;btn.innerText='已复制';setTimeout(function(){btn.innerText=o},1200);});}
+</script>
+</body>
+</html>
