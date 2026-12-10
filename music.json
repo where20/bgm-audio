@@ -1,6 +1,16 @@
 {
   "playlist": [
     {
+      "id": "好快的刀法_20261210",
+      "meme": "好快的刀法",
+      "date": "2026-12-10",
+      "style": "Rock摇滚(A慢热型,男声)",
+      "audio": "music/176_vocal_好快的刀法_20261210.mp3",
+      "image": "images/176_cover_好快的刀法_20261210.webp",
+      "lyrics": "lyrics/176_好快的刀法_20261210.lrc",
+      "seq": 176
+    },
+    {
       "id": "请看VCR_20261209",
       "meme": "请看VCR",
       "date": "2026-12-09",
@@ -1746,8 +1756,8 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-09",
-    "totalSongs": 175,
+    "lastUpdated": "2026-12-10",
+    "totalSongs": 176,
     "description": "热梗歌词音乐播放列表 - 每天自动更新",
     "lyricsSynced": true,
     "lyricsStorage": "separate-lrc",
