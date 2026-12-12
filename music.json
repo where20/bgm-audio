@@ -1,6 +1,16 @@
 {
   "playlist": [
     {
+      "id": "严肃品鉴_20261212",
+      "meme": "严肃品鉴",
+      "date": "2026-12-12",
+      "style": "Indie独立(B中速型,女声)",
+      "audio": "music/178_vocal_严肃品鉴_20261212.mp3",
+      "image": "images/178_cover_严肃品鉴_20261212.webp",
+      "lyrics": "lyrics/178_严肃品鉴_20261212.lrc",
+      "seq": 178
+    },
+    {
       "id": "不吃压力_20261211",
       "meme": "不吃压力",
       "date": "2026-12-11",
@@ -1766,8 +1776,8 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-11",
-    "totalSongs": 177,
+    "lastUpdated": "2026-12-12",
+    "totalSongs": 178,
     "description": "热梗歌词音乐播放列表 - 每天自动更新",
     "lyricsSynced": true,
     "lyricsStorage": "separate-lrc",
