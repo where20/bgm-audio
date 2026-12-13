@@ -1,6 +1,16 @@
 {
   "playlist": [
     {
+      "id": "幸福者退让_20261213",
+      "meme": "幸福者退让",
+      "date": "2026-12-13",
+      "style": "Rock摇滚(C波浪型,女声)",
+      "audio": "music/179_vocal_幸福者退让_20261213.mp3",
+      "image": "images/179_cover_幸福者退让_20261213.webp",
+      "lyrics": "lyrics/179_幸福者退让_20261213.lrc",
+      "seq": 179
+    },
+    {
       "id": "严肃品鉴_20261212",
       "meme": "严肃品鉴",
       "date": "2026-12-12",
@@ -1776,8 +1786,8 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-12",
-    "totalSongs": 178,
+    "lastUpdated": "2026-12-13",
+    "totalSongs": 179,
     "description": "热梗歌词音乐播放列表 - 每天自动更新",
     "lyricsSynced": true,
     "lyricsStorage": "separate-lrc",
