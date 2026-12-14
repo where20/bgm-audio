@@ -1,6 +1,16 @@
 {
   "playlist": [
     {
+      "id": "奶油苹果糖_20261214",
+      "meme": "奶油苹果糖",
+      "date": "2026-12-14",
+      "style": "City-Pop都市(A慢热型,男声)",
+      "audio": "music/180_vocal_奶油苹果糖_20261214.mp3",
+      "image": "images/180_cover_奶油苹果糖_20261214.webp",
+      "lyrics": "lyrics/180_奶油苹果糖_20261214.lrc",
+      "seq": 180
+    },
+    {
       "id": "幸福者退让_20261213",
       "meme": "幸福者退让",
       "date": "2026-12-13",
@@ -1786,8 +1796,8 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-13",
-    "totalSongs": 179,
+    "lastUpdated": "2026-12-14",
+    "totalSongs": 180,
     "description": "热梗歌词音乐播放列表 - 每天自动更新",
     "lyricsSynced": true,
     "lyricsStorage": "separate-lrc",
