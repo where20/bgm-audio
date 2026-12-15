@@ -1,6 +1,16 @@
 {
   "playlist": [
     {
+      "id": "奥德赛时期_20261215",
+      "meme": "奥德赛时期",
+      "date": "2026-12-15",
+      "style": "Pop流行(C波浪型,女声)",
+      "audio": "music/181_vocal_奥德赛时期_20261215.mp3",
+      "image": "images/181_cover_奥德赛时期_20261215.webp",
+      "lyrics": "lyrics/181_奥德赛时期_20261215.lrc",
+      "seq": 181
+    },
+    {
       "id": "奶油苹果糖_20261214",
       "meme": "奶油苹果糖",
       "date": "2026-12-14",
@@ -1796,8 +1806,8 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-14",
-    "totalSongs": 180,
+    "lastUpdated": "2026-12-15",
+    "totalSongs": 181,
     "description": "热梗歌词音乐播放列表 - 每天自动更新",
     "lyricsSynced": true,
     "lyricsStorage": "separate-lrc",
