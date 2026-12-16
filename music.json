@@ -1,6 +1,16 @@
 {
   "playlist": [
     {
+      "id": "去吧佛怒火莲_20261216",
+      "meme": "去吧佛怒火莲",
+      "date": "2026-12-16",
+      "style": "Electronic电子(E流行抒情,男声)",
+      "audio": "music/182_vocal_去吧佛怒火莲_20261216.mp3",
+      "image": "images/182_cover_去吧佛怒火莲_20261216.webp",
+      "lyrics": "lyrics/182_去吧佛怒火莲_20261216.lrc",
+      "seq": 182
+    },
+    {
       "id": "奥德赛时期_20261215",
       "meme": "奥德赛时期",
       "date": "2026-12-15",
@@ -1806,8 +1816,8 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-15",
-    "totalSongs": 181,
+    "lastUpdated": "2026-12-16",
+    "totalSongs": 182,
     "description": "热梗歌词音乐播放列表 - 每天自动更新",
     "lyricsSynced": true,
     "lyricsStorage": "separate-lrc",
