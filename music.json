@@ -1,6 +1,16 @@
 {
   "playlist": [
     {
+      "id": "硬照配硬曲_20261217",
+      "meme": "硬照配硬曲",
+      "date": "2026-12-17",
+      "style": "R&B节奏蓝调(D渐进型,女声)",
+      "audio": "music/183_vocal_硬照配硬曲_20261217.mp3",
+      "image": "images/183_cover_硬照配硬曲_20261217.webp",
+      "lyrics": "lyrics/183_硬照配硬曲_20261217.lrc",
+      "seq": 183
+    },
+    {
       "id": "去吧佛怒火莲_20261216",
       "meme": "去吧佛怒火莲",
       "date": "2026-12-16",
@@ -1816,8 +1826,8 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-16",
-    "totalSongs": 182,
+    "lastUpdated": "2026-12-17",
+    "totalSongs": 183,
     "description": "热梗歌词音乐播放列表 - 每天自动更新",
     "lyricsSynced": true,
     "lyricsStorage": "separate-lrc",
