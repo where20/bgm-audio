@@ -1,6 +1,16 @@
 {
   "playlist": [
     {
+      "id": "初雪一到自动触发铜锅涮肉_20261218",
+      "meme": "初雪一到自动触发铜锅涮肉",
+      "date": "2026-12-18",
+      "style": "City-Pop都市(B中速型,男声)",
+      "audio": "music/184_vocal_初雪一到自动触发铜锅涮肉_20261218.mp3",
+      "image": "images/184_cover_初雪一到自动触发铜锅涮肉_20261218.webp",
+      "lyrics": "lyrics/184_初雪一到自动触发铜锅涮肉_20261218.lrc",
+      "seq": 184
+    },
+    {
       "id": "硬照配硬曲_20261217",
       "meme": "硬照配硬曲",
       "date": "2026-12-17",
@@ -1826,8 +1836,8 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-17",
-    "totalSongs": 183,
+    "lastUpdated": "2026-12-18",
+    "totalSongs": 184,
     "description": "热梗歌词音乐播放列表 - 每天自动更新",
     "lyricsSynced": true,
     "lyricsStorage": "separate-lrc",
