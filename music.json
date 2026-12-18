@@ -1,6 +1,16 @@
 {
   "playlist": [
     {
+      "id": "硬照配硬曲_20261218",
+      "meme": "硬照配硬曲",
+      "date": "2026-12-18",
+      "style": "Pop流行(B中速型,女声)",
+      "audio": "music/185_vocal_硬照配硬曲_20261218.mp3",
+      "image": "images/185_cover_硬照配硬曲_20261218.webp",
+      "lyrics": "lyrics/185_硬照配硬曲_20261218.lrc",
+      "seq": 185
+    },
+    {
       "id": "初雪一到自动触发铜锅涮肉_20261218",
       "meme": "初雪一到自动触发铜锅涮肉",
       "date": "2026-12-18",
@@ -1837,7 +1847,7 @@
   ],
   "meta": {
     "lastUpdated": "2026-12-18",
-    "totalSongs": 184,
+    "totalSongs": 185,
     "description": "热梗歌词音乐播放列表 - 每天自动更新",
     "lyricsSynced": true,
     "lyricsStorage": "separate-lrc",
