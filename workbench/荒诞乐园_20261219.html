@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>工作台预览 · 荒诞乐园 · 20261219</title>
+<style>
+:root{--bg:#0D1117;--panel:#161B22;--panel2:#21262D;--line:#30363D;
+--fg:#E6EDF3;--dim:#8B949E;--green:#238636;--blue:#1F6FEB;--amber:#D29922;--red:#F85149}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,"PingFang SC","Microsoft YaHei",sans-serif;
+background:linear-gradient(135deg,#0D1117 0%,#161B22 100%);color:var(--fg);line-height:1.65;padding:24px}
+.wrap{max-width:1080px;margin:0 auto}
+a{color:#58A6FF}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.topbar h1{font-size:20px;font-weight:700}
+.back{font-size:13px;padding:7px 12px;border-radius:999px;background:var(--panel2);
+border:1px solid var(--line);text-decoration:none;color:var(--fg)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:18px}
+.card h2{font-size:16px;font-weight:700;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.hero{display:grid;grid-template-columns:240px 1fr;gap:20px;align-items:start}
+@media(max-width:720px){.hero{grid-template-columns:1fr}}
+.hero img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;background:var(--panel2)}
+.title{font-size:24px;font-weight:800;margin-bottom:6px}
+.meta{color:var(--dim);font-size:13px;margin-bottom:12px}
+.pill{display:inline-block;font-size:12px;padding:4px 10px;border-radius:999px;
+background:var(--panel2);border:1px solid var(--line);margin:0 6px 6px 0}
+audio{width:100%;margin-top:8px}
+.videos{display:grid;grid-template-columns:260px 1fr;gap:20px;align-items:start}
+@media(max-width:820px){.videos{grid-template-columns:1fr}}
+video{width:100%;border-radius:12px;background:#000;display:block}
+.vv{max-height:560px}
+.vnote{font-size:12px;color:var(--dim);margin-top:6px}
+.lyrics{max-height:420px;overflow:auto;border:1px solid var(--line);border-radius:12px;background:#0B0F14}
+.lyrics div{padding:7px 14px;font-size:14px;cursor:pointer;border-bottom:1px solid rgba(48,54,61,.45)}
+.lyrics div:hover{background:var(--panel2)}
+.lyrics .t{color:var(--dim);font-size:12px;margin-right:10px;font-variant-numeric:tabular-nums}
+.lyrics .tag{color:#58A6FF;font-size:12px;margin-right:8px}
+.origin{font-size:14px;color:#C9D1D9}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:900px){.grid3{grid-template-columns:1fr}}
+.plat{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:14px}
+.plat h3{font-size:14px;margin-bottom:8px}
+.plat .lbl{font-size:11px;color:var(--dim);text-transform:uppercase;letter-spacing:.04em;margin:10px 0 4px}
+.plat .val{font-size:13px;white-space:pre-wrap;word-break:break-word}
+.plat ol{margin-left:18px;font-size:12px;color:#C9D1D9}
+.copy{font-size:11px;padding:3px 9px;border-radius:6px;border:1px solid var(--line);
+background:var(--panel);color:var(--fg);cursor:pointer;margin-left:6px}
+.kv{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
+.kv div{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.kv .k{font-size:11px;color:var(--dim)}
+.kv .v{font-size:14px;font-weight:600;font-variant-numeric:tabular-nums}
+.ok{color:#3FB950}.bad{color:var(--red)}.warnc{color:var(--amber)}
+.note{font-size:12px;color:var(--dim);margin-top:10px}
+footer{color:var(--dim);font-size:12px;text-align:center;padding:16px 0 8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <h1>🛠 工作台预览 · 荒诞乐园</h1>
+    <a class="back" href="../index.html">← 返回播放器</a>
+  </div>
+
+  <div class="card">
+    <div class="hero">
+      <div><img src="../images/186_cover_荒诞乐园_20261219.webp" alt="荒诞乐园 封面"></div>
+      <div>
+        <div class="title">荒诞乐园</div>
+        <div class="meta">20261219 · 发布序号 186 · id <code>荒诞乐园_20261219</code></div>
+        <span class="pill">Indie独立(C波浪型,男声)</span>
+        <audio id="mainAudio" controls preload="metadata" src="../music/186_vocal_荒诞乐园_20261219.mp3"></audio>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>🎬 MV（外链播放，不占站点体积）</h2>
+    <div class="videos">
+        <div>
+          <video class="vv" controls preload="metadata" src="https://cloudimgs.iepose.cn/api/images/hm_%E8%8D%92%E8%AF%9E%E4%B9%90%E5%9B%AD_20261219_v916e.mp4"></video>
+          <div class="vnote">竖版 e（主用）· 1080×1920 ·
+          2:16.84 · 4.89 MB</div>
+        </div>
+        <div>
+          <video controls preload="metadata" src="https://cloudimgs.iepose.cn/api/images/hm_%E8%8D%92%E8%AF%9E%E4%B9%90%E5%9B%AD_20261219_h.mp4"></video>
+          <div class="vnote">横版（备用）· 1536×672 ·
+          2:16.83 · 7.53 MB</div>
+        </div></div>
+    <div class="kv" style="margin-top:14px"><div><div class="k">竖版 e 时长</div><div class="v">136.835s（原曲 136.696s）</div></div><div><div class="k">竖版 e 末 5 秒电平</div><div class="v">-19.0 dB</div></div><div><div class="k">竖版 e 体积</div><div class="v">11.06 MB</div></div><div><div class="k">横版 时长</div><div class="v">136.832s（原曲 136.696s）</div></div><div><div class="k">横版 末 5 秒电平</div><div class="v">-19.0 dB</div></div><div><div class="k">横版 体积</div><div class="v">7.53 MB</div></div></div>
+  </div>
+
+  <div class="card">
+    <h2>🎤 歌词时间轴 <span class="pill">点一行跳转播放</span></h2>
+    <div class="lyrics"><div onclick="seekTo(0.67)"><span class="t">0:00.67</span><span class="tag">[Intro]</span>荒诞乐园 开门营业</div><div onclick="seekTo(4.28)"><span class="t">0:04.28</span>脑袋游园 今天不歇</div><div onclick="seekTo(10.15)"><span class="t">0:10.15</span><span class="tag">[Verse]</span>烦恼过山 车冲上云霄</div><div onclick="seekTo(13.68)"><span class="t">0:13.68</span>旋转木马 藏多少欢笑</div><div onclick="seekTo(17.15)"><span class="t">0:17.15</span>生活玩笑 我笑着接招</div><div onclick="seekTo(20.72)"><span class="t">0:20.72</span>今天小孩 不许低调</div><div onclick="seekTo(24.85)"><span class="t">0:24.85</span><span class="tag">[Pre Chorus]</span>涂鸦晚霞 配帽子猫</div><div onclick="seekTo(28.55)"><span class="t">0:28.55</span>一句话 就把世界承包</div><div onclick="seekTo(32.28)"><span class="t">0:32.28</span>考试周里 KPI 堆高</div><div onclick="seekTo(36.15)"><span class="t">0:36.15</span>我偏要 乐园里疯跑</div><div onclick="seekTo(40.22)"><span class="t">0:40.22</span><span class="tag">[Chorus]</span>荒诞乐园 脑袋开满花</div><div onclick="seekTo(43.95)"><span class="t">0:43.95</span>过山车甩 愁云散天涯</div><div onclick="seekTo(47.74)"><span class="t">0:47.74</span>旋转木马 后藏着童话</div><div onclick="seekTo(51.42)"><span class="t">0:51.42</span>今天不许 不开心回家</div><div onclick="seekTo(55.44)"><span class="t">0:55.44</span><span class="tag">[Verse]</span>地铁口外 晚风轻拂面</div><div onclick="seekTo(59.15)"><span class="t">0:59.15</span>书包一甩 奔向糖果店</div><div onclick="seekTo(63.00)"><span class="t">1:03.00</span>年终总结 写成冒险篇</div><div onclick="seekTo(66.90)"><span class="t">1:06.90</span>我把自己 当主角出演</div><div onclick="seekTo(72.15)"><span class="t">1:12.15</span><span class="tag">[Pre Chorus]</span>随手自拍 配一句吐槽</div><div onclick="seekTo(74.95)"><span class="t">1:14.95</span>热榜前十 我热度八百兆</div><div onclick="seekTo(78.85)"><span class="t">1:18.85</span>情绪出口 不用费力找</div><div onclick="seekTo(82.05)"><span class="t">1:22.05</span>当小孩 今天最闪耀</div><div onclick="seekTo(87.17)"><span class="t">1:27.17</span><span class="tag">[Chorus]</span>荒诞乐园 脑袋开满花</div><div onclick="seekTo(90.44)"><span class="t">1:30.44</span>地铁口外 晚霞染晚茶</div><div onclick="seekTo(94.28)"><span class="t">1:34.28</span>涂鸦一笔 愁思全擦掉</div><div onclick="seekTo(97.81)"><span class="t">1:37.81</span>世界玩遍 我笑得像傻瓜</div><div onclick="seekTo(102.28)"><span class="t">1:42.28</span><span class="tag">[Bridge]</span>有人笑我 太荒唐太假</div><div onclick="seekTo(106.05)"><span class="t">1:46.05</span>可谁规定 成人不能娃</div><div onclick="seekTo(109.85)"><span class="t">1:49.85</span>一张纸片 也能建城堡</div><div onclick="seekTo(113.72)"><span class="t">1:53.72</span>快乐零成本 为何要押</div><div onclick="seekTo(118.51)"><span class="t">1:58.51</span><span class="tag">[Outro]</span>荒诞乐园 永远不打烊</div><div onclick="seekTo(122.42)"><span class="t">2:02.42</span>脑袋游园 暖到心发烫</div><div onclick="seekTo(126.45)"><span class="t">2:06.45</span>今天小孩 明天也闪亮</div><div onclick="seekTo(129.80)"><span class="t">2:09.80</span>世界很大 我慢慢逛</div></div>
+  </div>
+
+  <div class="card">
+    <h2>📖 这个梗的来历</h2>
+    <div class="origin">「我的脑袋住着一座游乐园」出自 2026 年 11 月 22 日发行的歌曲《荒诞乐园》,11 月下旬先在微博被安利,12 月 11 日起在抖音集中爆发,连续多天挂在热榜前二十,12 月 19 日冲到第 18 位、热度八百多万。玩法门槛极低——一张随手拍的晚霞、几笔涂鸦、一只戴帽子的猫,配上这句话就成立,所以评论区全在聊自己的奇思妙想。它在十二月中旬爆,是因为考试周、年终总结、KPI 全挤在一起,它给了人一个不费力的情绪出口:允许自己今天当一天小孩。</div><div class="note">一句话版（视频号用）：2026 年 12 月从微博火到抖音的治愈系热梗,一句话是「我的脑袋住着一座游乐园」,12 月 19 日还在抖音热榜第 18 位。</div>
+  </div>
+
+  <div class="card">
+    <h2>📱 三平台发布清单</h2>
+    <div class="grid3">
+        <div class="plat">
+          <h3>抖音
+            <span class="pill">warmup</span></h3>
+          <div class="lbl">标题 20/55 字
+            <button class="copy" onclick="copyText('t0',this)">复制</button></div>
+          <div class="val" id="t0">「荒诞乐园」｜「我的脑袋住着一座游乐园」</div>
+          <div class="lbl">文案 153/1000 字
+            <button class="copy" onclick="copyText('c0',this)">复制</button></div>
+          <div class="val" id="c0">「我的脑袋住着一座游乐园」——把自己的脑子当游乐园:烦恼送上过山车,快乐藏在旋转木马后面,今天不许不开心。2026 年 12 月从微博火到抖音,今天(12/19)还在抖音热榜第 18 位,热度八百多万。玩法门槛极低:一张晚霞照、几笔涂鸦、一只戴帽子的猫,配上这句话就成立。
+
+#热梗 #每日一歌 #原创音乐</div>
+          <div class="lbl">发布步骤</div>
+          <ol><li>抖音 App → 左下角「+」→ 选「视频」</li><li>上传竖版 MP4（9:16 / 1080×1920）—— 竖版只有这一版（整图直出·画面零文字），直接传</li><li>标题粘贴下方「标题」字段</li><li>文案粘贴下方「文案」字段（话题标签已在末尾）</li><li>🚫 不添加任何商品 / 不挂小黄车</li><li>✅ 勾选「高级设置 → 作者声明：内容由 AI 生成」（平台强制，不勾会被降权）</li><li>选封面：直接用视频默认帧（横版封面与竖版视频不匹配）</li><li>发布后 30 分钟内回复前 5 条评论（激活二次推荐池）</li></ol>
+          <div class="lbl">建议时间</div>
+          <div class="val">12:30 / 18:30 / 21:00</div>
+        </div>
+        <div class="plat">
+          <h3>视频号
+            <span class="pill">warmup</span></h3>
+          <div class="lbl">标题 4/22 字
+            <button class="copy" onclick="copyText('t1',this)">复制</button></div>
+          <div class="val" id="t1">荒诞乐园</div>
+          <div class="lbl">文案 214/1000 字
+            <button class="copy" onclick="copyText('c1',this)">复制</button></div>
+          <div class="val" id="c1">「我的脑袋住着一座游乐园」——把自己的脑子当游乐园:烦恼送上过山车,快乐藏在旋转木马后面,今天不许不开心。2026 年 12 月从微博火到抖音,今天(12/19)还在抖音热榜第 18 位,热度八百多万。玩法门槛极低:一张晚霞照、几笔涂鸦、一只戴帽子的猫,配上这句话就成立。
+
+2026 年 12 月从微博火到抖音的治愈系热梗,一句话是「我的脑袋住着一座游乐园」,12 月 19 日还在抖音热榜第 18 位。
+
+#热梗 #原创音乐</div>
+          <div class="lbl">发布步骤</div>
+          <ol><li>微信 → 「发现 → 视频号」→ 右上角「…」→ 创作者中心 → 发表视频</li><li>上传竖版 MP4（9:16 / 1080×1920）—— 竖版只有这一版（整图直出·画面零文字），直接传</li><li>标题粘贴下方「标题」字段（很短，注意 ≤22 字）</li><li>描述粘贴下方「文案」字段</li><li>✅ 勾选「原创声明」+「内容由 AI 生成」声明</li><li>封面：用视频默认帧（或从竖版视频里截一帧）</li><li>挂载音乐：选平台热门音乐会吃到音乐推荐流量</li></ol>
+          <div class="lbl">建议时间</div>
+          <div class="val">07:30 / 12:00 / 20:30</div>
+        </div>
+        <div class="plat">
+          <h3>小红书
+            <span class="pill">warmup</span></h3>
+          <div class="lbl">标题 4/20 字
+            <button class="copy" onclick="copyText('t2',this)">复制</button></div>
+          <div class="val" id="t2">荒诞乐园</div>
+          <div class="lbl">文案 381/1000 字
+            <button class="copy" onclick="copyText('c2',this)">复制</button></div>
+          <div class="val" id="c2">「我的脑袋住着一座游乐园」——把自己的脑子当游乐园:烦恼送上过山车,快乐藏在旋转木马后面,今天不许不开心。2026 年 12 月从微博火到抖音,今天(12/19)还在抖音热榜第 18 位,热度八百多万。玩法门槛极低:一张晚霞照、几笔涂鸦、一只戴帽子的猫,配上这句话就成立。
+
+「我的脑袋住着一座游乐园」出自 2026 年 11 月 22 日发行的歌曲《荒诞乐园》,11 月下旬先在微博被安利,12 月 11 日起在抖音集中爆发,连续多天挂在热榜前二十,12 月 19 日冲到第 18 位、热度八百多万。玩法门槛极低——一张随手拍的晚霞、几笔涂鸦、一只戴帽子的猫,配上这句话就成立,所以评论区全在聊自己的奇思妙想。它在十二月中旬爆,是因为考试周、年终总结、KPI 全挤在一起,它给了人一个不费力的情绪出口:允许自己今天当一天小孩。
+
+#热梗 #AI音乐 #原创音乐</div>
+          <div class="lbl">发布步骤</div>
+          <ol><li>小红书 App → 左下角「+」→ 选「视频」</li><li>上传竖版 MP4（9:16 / 1080×1920）—— 竖版只有这一版（整图直出·画面零文字），直接传</li><li>标题粘贴下方「标题」字段（很短，注意 ≤20 字）</li><li>正文粘贴下方「文案」字段（含梗的来历，别删）</li><li>✅ 勾选「内容由 AI 生成」声明（平台强制，不标会被限流）</li><li>封面：用视频默认帧（或单做一张竖版封面图）</li><li>话题标签：正文末尾已带；可再补一个梗的来源关键词（如原曲名）</li><li>发布后 1 小时内回评论区，把「什么意思」的评论顶上来（吃搜索长尾）</li></ol>
+          <div class="lbl">建议时间</div>
+          <div class="val">12:00 / 20:00 / 22:00</div>
+        </div></div>
+  </div>
+
+  <div class="card">
+    <h2>🛡 发布前门禁（阻断）</h2>
+    <span class="pill ok">✅ 通过</span><span class="pill">共 1 轮</span><div class="kv" style="margin-top:12px"><div><div class="k">结论</div><div class="v">通过</div></div><div><div class="k">G7 歌词召回率</div><div class="v">0.9502</div></div><div><div class="k">音频时长</div><div class="v">136.7 s</div></div><div><div class="k">正文字数</div><div class="v">336</div></div><div><div class="k">副歌次数</div><div class="v">2</div></div><div><div class="k">重复率</div><div class="v">0.0</div></div><div><div class="k">结尾判定</div><div class="v">OK</div></div><div><div class="k">尾奏空窗</div><div class="v">7.7 s</div></div><div><div class="k">末句时间</div><div class="v">129 s</div></div><div><div class="k">节奏档位</div><div class="v">C</div></div></div>
+  </div>
+
+  <div class="card">
+    <h2>🌐 发布后线上审计（软失败）</h2>
+    <span class="pill ok">FAIL 0</span><span class="pill warnc">WARN 60</span><div class="note">线上审计在发布之后跑，属软失败；WARN 多为历史欠账（无配图 / 同步可疑），不影响本次发布。</div>
+    <div class="kv" style="margin-top:12px"><div><div class="k">线上音频</div><div class="v">200 · 2,735,293 B</div></div><div><div class="k">线上封面</div><div class="v">200 · 113,320 B</div></div><div><div class="k">线上歌词</div><div class="v">200 · 1,382 B</div></div></div>
+  </div>
+
+  <footer>
+    由 make_workbench_page.py 自动生成 · 对应任务生成时间 2026-12-19 12:18:44<br>
+    音频/封面/歌词走站点同源相对路径；MV 走图床外链（发布仓不含 videos/）
+  </footer>
+</div>
+<script>
+function seekTo(t){var a=document.getElementById('mainAudio');
+if(!a)return; a.currentTime=t; a.play();}
+function copyText(id,btn){var el=document.getElementById(id); if(!el)return;
+var txt=el.innerText;
+(navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject())
+ .then(function(){var o=btn.innerText;btn.innerText='已复制';setTimeout(function(){btn.innerText=o},1200);})
+ .catch(function(){var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);
+ ta.select();document.execCommand('copy');document.body.removeChild(ta);
+ var o=btn.innerText;btn.innerText='已复制';setTimeout(function(){btn.innerText=o},1200);});}
+</script>
+</body>
+</html>
