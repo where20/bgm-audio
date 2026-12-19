@@ -1,6 +1,16 @@
 {
   "playlist": [
     {
+      "id": "荒诞乐园_20261219",
+      "meme": "荒诞乐园",
+      "date": "2026-12-19",
+      "style": "Indie独立(C波浪型,男声)",
+      "audio": "music/186_vocal_荒诞乐园_20261219.mp3",
+      "image": "images/186_cover_荒诞乐园_20261219.webp",
+      "lyrics": "lyrics/186_荒诞乐园_20261219.lrc",
+      "seq": 186
+    },
+    {
       "id": "硬照配硬曲_20261218",
       "meme": "硬照配硬曲",
       "date": "2026-12-18",
@@ -1846,8 +1856,8 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-18",
-    "totalSongs": 185,
+    "lastUpdated": "2026-12-19",
+    "totalSongs": 186,
     "description": "热梗歌词音乐播放列表 - 每天自动更新",
     "lyricsSynced": true,
     "lyricsStorage": "separate-lrc",
