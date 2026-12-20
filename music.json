@@ -1,6 +1,16 @@
 {
   "playlist": [
     {
+      "id": "词元_20261220",
+      "meme": "词元",
+      "date": "2026-12-20",
+      "style": "City-Pop都市(E流行抒情,女声)",
+      "audio": "music/187_vocal_词元_20261220.mp3",
+      "image": "images/187_cover_词元_20261220.webp",
+      "lyrics": "lyrics/187_词元_20261220.lrc",
+      "seq": 187
+    },
+    {
       "id": "荒诞乐园_20261219",
       "meme": "荒诞乐园",
       "date": "2026-12-19",
@@ -1856,8 +1866,8 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-19",
-    "totalSongs": 186,
+    "lastUpdated": "2026-12-20",
+    "totalSongs": 187,
     "description": "热梗歌词音乐播放列表 - 每天自动更新",
     "lyricsSynced": true,
     "lyricsStorage": "separate-lrc",
