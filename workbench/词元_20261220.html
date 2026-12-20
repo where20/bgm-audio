@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>工作台预览 · 词元 · 20261220</title>
+<style>
+:root{--bg:#0D1117;--panel:#161B22;--panel2:#21262D;--line:#30363D;
+--fg:#E6EDF3;--dim:#8B949E;--green:#238636;--blue:#1F6FEB;--amber:#D29922;--red:#F85149}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,"PingFang SC","Microsoft YaHei",sans-serif;
+background:linear-gradient(135deg,#0D1117 0%,#161B22 100%);color:var(--fg);line-height:1.65;padding:24px}
+.wrap{max-width:1080px;margin:0 auto}
+a{color:#58A6FF}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.topbar h1{font-size:20px;font-weight:700}
+.back{font-size:13px;padding:7px 12px;border-radius:999px;background:var(--panel2);
+border:1px solid var(--line);text-decoration:none;color:var(--fg)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:18px}
+.card h2{font-size:16px;font-weight:700;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.hero{display:grid;grid-template-columns:240px 1fr;gap:20px;align-items:start}
+@media(max-width:720px){.hero{grid-template-columns:1fr}}
+.hero img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;background:var(--panel2)}
+.title{font-size:24px;font-weight:800;margin-bottom:6px}
+.meta{color:var(--dim);font-size:13px;margin-bottom:12px}
+.pill{display:inline-block;font-size:12px;padding:4px 10px;border-radius:999px;
+background:var(--panel2);border:1px solid var(--line);margin:0 6px 6px 0}
+audio{width:100%;margin-top:8px}
+.videos{display:grid;grid-template-columns:260px 1fr;gap:20px;align-items:start}
+@media(max-width:820px){.videos{grid-template-columns:1fr}}
+video{width:100%;border-radius:12px;background:#000;display:block}
+.vv{max-height:560px}
+.vnote{font-size:12px;color:var(--dim);margin-top:6px}
+.lyrics{max-height:420px;overflow:auto;border:1px solid var(--line);border-radius:12px;background:#0B0F14}
+.lyrics div{padding:7px 14px;font-size:14px;cursor:pointer;border-bottom:1px solid rgba(48,54,61,.45)}
+.lyrics div:hover{background:var(--panel2)}
+.lyrics .t{color:var(--dim);font-size:12px;margin-right:10px;font-variant-numeric:tabular-nums}
+.lyrics .tag{color:#58A6FF;font-size:12px;margin-right:8px}
+.origin{font-size:14px;color:#C9D1D9}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:900px){.grid3{grid-template-columns:1fr}}
+.plat{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:14px}
+.plat h3{font-size:14px;margin-bottom:8px}
+.plat .lbl{font-size:11px;color:var(--dim);text-transform:uppercase;letter-spacing:.04em;margin:10px 0 4px}
+.plat .val{font-size:13px;white-space:pre-wrap;word-break:break-word}
+.plat ol{margin-left:18px;font-size:12px;color:#C9D1D9}
+.copy{font-size:11px;padding:3px 9px;border-radius:6px;border:1px solid var(--line);
+background:var(--panel);color:var(--fg);cursor:pointer;margin-left:6px}
+.kv{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
+.kv div{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.kv .k{font-size:11px;color:var(--dim)}
+.kv .v{font-size:14px;font-weight:600;font-variant-numeric:tabular-nums}
+.ok{color:#3FB950}.bad{color:var(--red)}.warnc{color:var(--amber)}
+.note{font-size:12px;color:var(--dim);margin-top:10px}
+footer{color:var(--dim);font-size:12px;text-align:center;padding:16px 0 8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <h1>🛠 工作台预览 · 词元</h1>
+    <a class="back" href="../index.html">← 返回播放器</a>
+  </div>
+
+  <div class="card">
+    <div class="hero">
+      <div><img src="../images/187_cover_词元_20261220.webp" alt="词元 封面"></div>
+      <div>
+        <div class="title">词元</div>
+        <div class="meta">20261220 · 发布序号 187 · id <code>词元_20261220</code></div>
+        <span class="pill">City-Pop都市(E流行抒情,女声)</span>
+        <audio id="mainAudio" controls preload="metadata" src="../music/187_vocal_词元_20261220.mp3"></audio>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>🎬 MV（外链播放，不占站点体积）</h2>
+    <div class="videos">
+        <div>
+          <video class="vv" controls preload="metadata" src="https://cloudimgs.iepose.cn/api/images/hm_%E8%AF%8D%E5%85%83_20261220_v916e.mp4"></video>
+          <div class="vnote">竖版 e（主用）· 1080×1920 ·
+          2:07.55 · 4.19 MB</div>
+        </div>
+        <div>
+          <video controls preload="metadata" src="https://cloudimgs.iepose.cn/api/images/hm_%E8%AF%8D%E5%85%83_20261220_h.mp4"></video>
+          <div class="vnote">横版（备用）· 1536×672 ·
+          2:07.53 · 6.65 MB</div>
+        </div></div>
+    <div class="kv" style="margin-top:14px"><div><div class="k">竖版 e 时长</div><div class="v">127.547s（原曲 127.361s）</div></div><div><div class="k">竖版 e 末 5 秒电平</div><div class="v">-19.1 dB</div></div><div><div class="k">竖版 e 体积</div><div class="v">9.55 MB</div></div><div><div class="k">横版 时长</div><div class="v">127.532s（原曲 127.361s）</div></div><div><div class="k">横版 末 5 秒电平</div><div class="v">-19.0 dB</div></div><div><div class="k">横版 体积</div><div class="v">6.65 MB</div></div></div>
+  </div>
+
+  <div class="card">
+    <h2>🎤 歌词时间轴 <span class="pill">点一行跳转播放</span></h2>
+    <div class="lyrics"><div onclick="seekTo(0.62)"><span class="t">0:00.62</span><span class="tag">[Intro]</span>词元回响 夜色微凉</div><div onclick="seekTo(1.42)"><span class="t">0:01.42</span>Token来 词元回</div><div onclick="seekTo(9.11)"><span class="t">0:09.11</span><span class="tag">[Verse]</span>指尖轻点 屏幕发光</div><div onclick="seekTo(13.12)"><span class="t">0:13.12</span>聊到一半 脑袋发烫</div><div onclick="seekTo(17.30)"><span class="t">0:17.30</span>一句中文 好几块糖</div><div onclick="seekTo(20.50)"><span class="t">0:20.50</span>算账声里 心情跌宕</div><div onclick="seekTo(25.07)"><span class="t">0:25.07</span><span class="tag">[Pre Chorus]</span>你这句话 吃我三行</div><div onclick="seekTo(28.98)"><span class="t">0:28.98</span>我回一句 余额见底</div><div onclick="seekTo(33.15)"><span class="t">0:33.15</span>中文骂人 特别费币</div><div onclick="seekTo(35.95)"><span class="t">0:35.95</span>想闭上嘴 都要氪金</div><div onclick="seekTo(39.88)"><span class="t">0:39.88</span><span class="tag">[Chorus]</span>Token来 词元回</div><div onclick="seekTo(41.85)"><span class="t">0:41.85</span>喊它回来 别下线</div><div onclick="seekTo(44.75)"><span class="t">0:44.75</span>聊到断电 人躺平</div><div onclick="seekTo(47.75)"><span class="t">0:47.75</span>余额归零 梦也停</div><div onclick="seekTo(53.65)"><span class="t">0:53.65</span><span class="tag">[Verse]</span>地铁晃荡 手机发烫</div><div onclick="seekTo(57.05)"><span class="t">0:57.05</span>群聊消息 叮叮当当</div><div onclick="seekTo(61.43)"><span class="t">1:01.43</span>英文便宜 中文溢价</div><div onclick="seekTo(65.25)"><span class="t">1:05.25</span>骂人像在 烧钱买糖</div><div onclick="seekTo(69.58)"><span class="t">1:09.58</span><span class="tag">[Pre Chorus]</span>表情包里 藏着账单</div><div onclick="seekTo(73.45)"><span class="t">1:13.45</span>每字每句 都在扣款</div><div onclick="seekTo(77.25)"><span class="t">1:17.25</span>想说爱你 好多 Token</div><div onclick="seekTo(80.65)"><span class="t">1:20.65</span>最后只能 省着发晚安</div><div onclick="seekTo(84.80)"><span class="t">1:24.80</span><span class="tag">[Chorus]</span>Token来 词元回</div><div onclick="seekTo(87.00)"><span class="t">1:27.00</span>地铁口喊 它别睡</div><div onclick="seekTo(89.95)"><span class="t">1:29.95</span>算完账单 人先退</div><div onclick="seekTo(92.95)"><span class="t">1:32.95</span>下次上线 再续费</div><div onclick="seekTo(97.91)"><span class="t">1:37.91</span><span class="tag">[Bridge]</span>它像宠物 喂饱就跑</div><div onclick="seekTo(100.03)"><span class="t">1:40.03</span>夜夜陪聊 不要回报</div><div onclick="seekTo(102.05)"><span class="t">1:42.05</span>可我余额 实在太少</div><div onclick="seekTo(106.36)"><span class="t">1:46.36</span>先躺为敬 任它飘摇</div><div onclick="seekTo(113.35)"><span class="t">1:53.35</span><span class="tag">[Outro]</span>Token来 词元回</div><div onclick="seekTo(117.16)"><span class="t">1:57.16</span>夜色尽头 人已睡</div><div onclick="seekTo(121.21)"><span class="t">2:01.21</span>梦里再聊 也不亏</div></div>
+  </div>
+
+  <div class="card">
+    <h2>📖 这个梗的来历</h2>
+    <div class="origin">「词元」是 AI 处理信息的最小计量单位（Token）——大模型把文字切成一块块来读、也算账。<br>2026年12月1日，《咬文嚼字》发布年度十大流行语，「词元」排在第一位。<br>因为每次跟 AI 聊天都在烧它，网友把它借来当自己的精神额度：聊到一半宣布「我 Token 不够了」，像唤一只喂饱就不理人的电子宠物一样喊「Token 来」「Token 回」。<br>还有个更细的观察：中文一个字往往要拆成好几个 token 才算得完，于是「中文溢价」成了新梗——用中文骂人特别费。</div><div class="note">一句话版（视频号用）：2026年12月1日，《咬文嚼字》发布年度十大流行语，「词元」排在第一位。</div>
+  </div>
+
+  <div class="card">
+    <h2>📱 三平台发布清单</h2>
+    <div class="grid3">
+        <div class="plat">
+          <h3>抖音
+            <span class="pill">warmup</span></h3>
+          <div class="lbl">标题 10/55 字
+            <button class="copy" onclick="copyText('t0',this)">复制</button></div>
+          <div class="val" id="t0">词元烧完了，我先下线</div>
+          <div class="lbl">文案 218/1000 字
+            <button class="copy" onclick="copyText('c0',this)">复制</button></div>
+          <div class="val" id="c0">词元烧完了，我先下线
+
+词元（Token）是 AI 处理信息的最小计量单位——一个字被切成一块块来算账。
+现在大家把它借来当自己的精神额度：跟 AI 聊到一半就说「我 Token 不够了」，还像唤一只喂饱就不理人的电子宠物那样喊「Token 来」「Token 回」。
+更绝的是中文比英文贵得多，一个汉字要拆成好几个 token，于是有了「中文溢价」。
+这首歌写给所有深夜对着屏幕算账、最后余额归零的人。
+
+#热梗 #每日一歌 #原创音乐</div>
+          <div class="lbl">发布步骤</div>
+          <ol><li>抖音 App → 左下角「+」→ 选「视频」</li><li>上传竖版 MP4（9:16 / 1080×1920）—— 竖版只有这一版（整图直出·画面零文字），直接传</li><li>标题粘贴下方「标题」字段</li><li>文案粘贴下方「文案」字段（话题标签已在末尾）</li><li>🚫 不添加任何商品 / 不挂小黄车</li><li>✅ 勾选「高级设置 → 作者声明：内容由 AI 生成」（平台强制，不勾会被降权）</li><li>选封面：直接用视频默认帧（横版封面与竖版视频不匹配）</li><li>发布后 30 分钟内回复前 5 条评论（激活二次推荐池）</li></ol>
+          <div class="lbl">建议时间</div>
+          <div class="val">12:30 / 18:30 / 21:00</div>
+        </div>
+        <div class="plat">
+          <h3>视频号
+            <span class="pill">warmup</span></h3>
+          <div class="lbl">标题 2/22 字
+            <button class="copy" onclick="copyText('t1',this)">复制</button></div>
+          <div class="val" id="t1">词元</div>
+          <div class="lbl">文案 251/1000 字
+            <button class="copy" onclick="copyText('c1',this)">复制</button></div>
+          <div class="val" id="c1">词元烧完了，我先下线
+
+词元（Token）是 AI 处理信息的最小计量单位——一个字被切成一块块来算账。
+现在大家把它借来当自己的精神额度：跟 AI 聊到一半就说「我 Token 不够了」，还像唤一只喂饱就不理人的电子宠物那样喊「Token 来」「Token 回」。
+更绝的是中文比英文贵得多，一个汉字要拆成好几个 token，于是有了「中文溢价」。
+这首歌写给所有深夜对着屏幕算账、最后余额归零的人。
+
+2026年12月1日，《咬文嚼字》发布年度十大流行语，「词元」排在第一位。
+
+#热梗 #原创音乐</div>
+          <div class="lbl">发布步骤</div>
+          <ol><li>微信 → 「发现 → 视频号」→ 右上角「…」→ 创作者中心 → 发表视频</li><li>上传竖版 MP4（9:16 / 1080×1920）—— 竖版只有这一版（整图直出·画面零文字），直接传</li><li>标题粘贴下方「标题」字段（很短，注意 ≤22 字）</li><li>描述粘贴下方「文案」字段</li><li>✅ 勾选「原创声明」+「内容由 AI 生成」声明</li><li>封面：用视频默认帧（或从竖版视频里截一帧）</li><li>挂载音乐：选平台热门音乐会吃到音乐推荐流量</li></ol>
+          <div class="lbl">建议时间</div>
+          <div class="val">07:30 / 12:00 / 20:30</div>
+        </div>
+        <div class="plat">
+          <h3>小红书
+            <span class="pill">warmup</span></h3>
+          <div class="lbl">标题 11/20 字
+            <button class="copy" onclick="copyText('t2',this)">复制</button></div>
+          <div class="val" id="t2">词元｜烧完了，我先下线</div>
+          <div class="lbl">文案 452/1000 字
+            <button class="copy" onclick="copyText('c2',this)">复制</button></div>
+          <div class="val" id="c2">词元烧完了，我先下线
+
+词元（Token）是 AI 处理信息的最小计量单位——一个字被切成一块块来算账。
+现在大家把它借来当自己的精神额度：跟 AI 聊到一半就说「我 Token 不够了」，还像唤一只喂饱就不理人的电子宠物那样喊「Token 来」「Token 回」。
+更绝的是中文比英文贵得多，一个汉字要拆成好几个 token，于是有了「中文溢价」。
+这首歌写给所有深夜对着屏幕算账、最后余额归零的人。
+
+「词元」是 AI 处理信息的最小计量单位（Token）——大模型把文字切成一块块来读、也算账。
+2026年12月1日，《咬文嚼字》发布年度十大流行语，「词元」排在第一位。
+因为每次跟 AI 聊天都在烧它，网友把它借来当自己的精神额度：聊到一半宣布「我 Token 不够了」，像唤一只喂饱就不理人的电子宠物一样喊「Token 来」「Token 回」。
+还有个更细的观察：中文一个字往往要拆成好几个 token 才算得完，于是「中文溢价」成了新梗——用中文骂人特别费。
+
+#热梗 #AI音乐 #原创音乐</div>
+          <div class="lbl">发布步骤</div>
+          <ol><li>小红书 App → 左下角「+」→ 选「视频」</li><li>上传竖版 MP4（9:16 / 1080×1920）—— 竖版只有这一版（整图直出·画面零文字），直接传</li><li>标题粘贴下方「标题」字段（很短，注意 ≤20 字）</li><li>正文粘贴下方「文案」字段（含梗的来历，别删）</li><li>✅ 勾选「内容由 AI 生成」声明（平台强制，不标会被限流）</li><li>封面：用视频默认帧（或单做一张竖版封面图）</li><li>话题标签：正文末尾已带；可再补一个梗的来源关键词（如原曲名）</li><li>发布后 1 小时内回评论区，把「什么意思」的评论顶上来（吃搜索长尾）</li></ol>
+          <div class="lbl">建议时间</div>
+          <div class="val">12:00 / 20:00 / 22:00</div>
+        </div></div>
+  </div>
+
+  <div class="card">
+    <h2>🛡 发布前门禁（阻断）</h2>
+    <span class="pill ok">✅ 通过</span><span class="pill">共 1 轮</span><div class="kv" style="margin-top:12px"><div><div class="k">结论</div><div class="v">通过</div></div><div><div class="k">G7 歌词召回率</div><div class="v">0.803</div></div><div><div class="k">音频时长</div><div class="v">127.36 s</div></div><div><div class="k">正文字数</div><div class="v">298</div></div><div><div class="k">副歌次数</div><div class="v">2</div></div><div><div class="k">重复率</div><div class="v">0.0</div></div><div><div class="k">结尾判定</div><div class="v">OK</div></div><div><div class="k">尾奏空窗</div><div class="v">6.36 s</div></div><div><div class="k">末句时间</div><div class="v">121 s</div></div><div><div class="k">节奏档位</div><div class="v">E</div></div></div>
+  </div>
+
+  <div class="card">
+    <h2>🌐 发布后线上审计（软失败）</h2>
+    <span class="pill ok">FAIL 0</span><span class="pill warnc">WARN 60</span><div class="note">线上审计在发布之后跑，属软失败；WARN 多为历史欠账（无配图 / 同步可疑），不影响本次发布。</div>
+    <div class="kv" style="margin-top:12px"><div><div class="k">线上音频</div><div class="v">200 · 2,548,779 B</div></div><div><div class="k">线上封面</div><div class="v">200 · 27,074 B</div></div><div><div class="k">线上歌词</div><div class="v">200 · 1,215 B</div></div></div>
+  </div>
+
+  <footer>
+    由 make_workbench_page.py 自动生成 · 对应任务生成时间 2026-12-20 12:26:44<br>
+    音频/封面/歌词走站点同源相对路径；MV 走图床外链（发布仓不含 videos/）
+  </footer>
+</div>
+<script>
+function seekTo(t){var a=document.getElementById('mainAudio');
+if(!a)return; a.currentTime=t; a.play();}
+function copyText(id,btn){var el=document.getElementById(id); if(!el)return;
+var txt=el.innerText;
+(navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject())
+ .then(function(){var o=btn.innerText;btn.innerText='已复制';setTimeout(function(){btn.innerText=o},1200);})
+ .catch(function(){var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);
+ ta.select();document.execCommand('copy');document.body.removeChild(ta);
+ var o=btn.innerText;btn.innerText='已复制';setTimeout(function(){btn.innerText=o},1200);});}
+</script>
+</body>
+</html>
