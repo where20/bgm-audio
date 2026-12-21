@@ -1,6 +1,16 @@
 {
   "playlist": [
     {
+      "id": "古有望梅止渴今有望煤取暖_20261221",
+      "meme": "古有望梅止渴今有望煤取暖",
+      "date": "2026-12-21",
+      "style": "R&B节奏蓝调(D渐进型,男声)",
+      "audio": "music/188_vocal_古有望梅止渴今有望煤取暖_20261221.mp3",
+      "image": "images/188_cover_古有望梅止渴今有望煤取暖_20261221.webp",
+      "lyrics": "lyrics/188_古有望梅止渴今有望煤取暖_20261221.lrc",
+      "seq": 188
+    },
+    {
       "id": "词元_20261220",
       "meme": "词元",
       "date": "2026-12-20",
@@ -1866,8 +1876,8 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-20",
-    "totalSongs": 187,
+    "lastUpdated": "2026-12-21",
+    "totalSongs": 188,
     "description": "热梗歌词音乐播放列表 - 每天自动更新",
     "lyricsSynced": true,
     "lyricsStorage": "separate-lrc",
