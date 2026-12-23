@@ -1,6 +1,16 @@
 {
   "playlist": [
     {
+      "id": "不愧是在冰里冻了70年_20261223",
+      "meme": "不愧是在冰里冻了70年",
+      "date": "2026-12-23",
+      "style": "City-Pop都市(C波浪型,男声)",
+      "audio": "music/190_vocal_不愧是在冰里冻了70年_20261223.mp3",
+      "image": "images/190_cover_不愧是在冰里冻了70年_20261223.webp",
+      "lyrics": "lyrics/190_不愧是在冰里冻了70年_20261223.lrc",
+      "seq": 190
+    },
+    {
       "id": "周末熟人见面不咕嘟_20261222",
       "meme": "周末熟人见面不咕嘟",
       "date": "2026-12-22",
@@ -1886,8 +1896,8 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-22",
-    "totalSongs": 189,
+    "lastUpdated": "2026-12-23",
+    "totalSongs": 190,
     "description": "热梗歌词音乐播放列表 - 每天自动更新",
     "lyricsSynced": true,
     "lyricsStorage": "separate-lrc",
