@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>工作台预览 · 懂你意思 · 20261224</title>
+<style>
+:root{--bg:#0D1117;--panel:#161B22;--panel2:#21262D;--line:#30363D;
+--fg:#E6EDF3;--dim:#8B949E;--green:#238636;--blue:#1F6FEB;--amber:#D29922;--red:#F85149}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,"PingFang SC","Microsoft YaHei",sans-serif;
+background:linear-gradient(135deg,#0D1117 0%,#161B22 100%);color:var(--fg);line-height:1.65;padding:24px}
+.wrap{max-width:1080px;margin:0 auto}
+a{color:#58A6FF}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.topbar h1{font-size:20px;font-weight:700}
+.back{font-size:13px;padding:7px 12px;border-radius:999px;background:var(--panel2);
+border:1px solid var(--line);text-decoration:none;color:var(--fg)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:18px}
+.card h2{font-size:16px;font-weight:700;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.hero{display:grid;grid-template-columns:240px 1fr;gap:20px;align-items:start}
+@media(max-width:720px){.hero{grid-template-columns:1fr}}
+.hero img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;background:var(--panel2)}
+.title{font-size:24px;font-weight:800;margin-bottom:6px}
+.meta{color:var(--dim);font-size:13px;margin-bottom:12px}
+.pill{display:inline-block;font-size:12px;padding:4px 10px;border-radius:999px;
+background:var(--panel2);border:1px solid var(--line);margin:0 6px 6px 0}
+audio{width:100%;margin-top:8px}
+.videos{display:grid;grid-template-columns:260px 1fr;gap:20px;align-items:start}
+@media(max-width:820px){.videos{grid-template-columns:1fr}}
+video{width:100%;border-radius:12px;background:#000;display:block}
+.vv{max-height:560px}
+.vnote{font-size:12px;color:var(--dim);margin-top:6px}
+.lyrics{max-height:420px;overflow:auto;border:1px solid var(--line);border-radius:12px;background:#0B0F14}
+.lyrics div{padding:7px 14px;font-size:14px;cursor:pointer;border-bottom:1px solid rgba(48,54,61,.45)}
+.lyrics div:hover{background:var(--panel2)}
+.lyrics .t{color:var(--dim);font-size:12px;margin-right:10px;font-variant-numeric:tabular-nums}
+.lyrics .tag{color:#58A6FF;font-size:12px;margin-right:8px}
+.origin{font-size:14px;color:#C9D1D9}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:900px){.grid3{grid-template-columns:1fr}}
+.plat{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:14px}
+.plat h3{font-size:14px;margin-bottom:8px}
+.plat .lbl{font-size:11px;color:var(--dim);text-transform:uppercase;letter-spacing:.04em;margin:10px 0 4px}
+.plat .val{font-size:13px;white-space:pre-wrap;word-break:break-word}
+.plat ol{margin-left:18px;font-size:12px;color:#C9D1D9}
+.copy{font-size:11px;padding:3px 9px;border-radius:6px;border:1px solid var(--line);
+background:var(--panel);color:var(--fg);cursor:pointer;margin-left:6px}
+.kv{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
+.kv div{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.kv .k{font-size:11px;color:var(--dim)}
+.kv .v{font-size:14px;font-weight:600;font-variant-numeric:tabular-nums}
+.ok{color:#3FB950}.bad{color:var(--red)}.warnc{color:var(--amber)}
+.note{font-size:12px;color:var(--dim);margin-top:10px}
+footer{color:var(--dim);font-size:12px;text-align:center;padding:16px 0 8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <h1>🛠 工作台预览 · 懂你意思</h1>
+    <a class="back" href="../index.html">← 返回播放器</a>
+  </div>
+
+  <div class="card">
+    <div class="hero">
+      <div><img src="../images/191_cover_懂你意思_20261224.webp" alt="懂你意思 封面"></div>
+      <div>
+        <div class="title">懂你意思</div>
+        <div class="meta">20261224 · 发布序号 191 · id <code>懂你意思_20261224</code></div>
+        <span class="pill">Rock摇滚(E流行抒情,女声)</span>
+        <audio id="mainAudio" controls preload="metadata" src="../music/191_vocal_懂你意思_20261224.mp3"></audio>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>🎬 MV（外链播放，不占站点体积）</h2>
+    <div class="note">本次没有可用的 MV 外链（publish_social_pack 未产出或未上传）。</div>
+    <div class="kv" style="margin-top:14px"><div><div class="k">横版 时长</div><div class="v">132.6s（原曲 132.5s）</div></div><div><div class="k">横版 末 5 秒电平</div><div class="v">-11.9 dB</div></div><div><div class="k">横版 体积</div><div class="v">4.08 MB</div></div></div>
+  </div>
+
+  <div class="card">
+    <h2>🎤 歌词时间轴 <span class="pill">点一行跳转播放</span></h2>
+    <div class="lyrics"><div onclick="seekTo(0.00)"><span class="t">0:00.00</span><span class="tag">[Intro]</span>懂你意思 心照不宣</div><div onclick="seekTo(3.58)"><span class="t">0:03.58</span>年末弹幕 刷屏不断</div><div onclick="seekTo(20.15)"><span class="t">0:20.15</span><span class="tag">[Verse]</span>屏幕两端 暗号交换</div><div onclick="seekTo(22.28)"><span class="t">0:22.28</span>指尖轻敲 四字成章</div><div onclick="seekTo(26.85)"><span class="t">0:26.85</span>弹幕飞过 600万遍</div><div onclick="seekTo(29.10)"><span class="t">0:29.10</span>你我默契 无需多讲</div><div onclick="seekTo(33.45)"><span class="t">0:33.45</span><span class="tag">[Pre Chorus]</span>言外之意 脑洞对上</div><div onclick="seekTo(35.80)"><span class="t">0:35.80</span>一句懂你 瞬间破防</div><div onclick="seekTo(40.15)"><span class="t">0:40.15</span>年度弹幕 253万人</div><div onclick="seekTo(42.60)"><span class="t">0:42.60</span>齐刷刷 敲出光芒</div><div onclick="seekTo(46.85)"><span class="t">0:46.85</span><span class="tag">[Chorus]</span>懂你意思 敲弹幕呀</div><div onclick="seekTo(50.15)"><span class="t">0:50.15</span>默契对上 笑出声来</div><div onclick="seekTo(53.45)"><span class="t">0:53.45</span>年末暗号 心照不宣</div><div onclick="seekTo(56.76)"><span class="t">0:56.76</span>弹幕飞过 瞬间就懂</div><div onclick="seekTo(60.10)"><span class="t">1:00.10</span><span class="tag">[Verse]</span>茶水间里 暗号闪现</div><div onclick="seekTo(62.62)"><span class="t">1:02.62</span>同事挑眉 我敲四字</div><div onclick="seekTo(66.74)"><span class="t">1:06.74</span>地铁站口 人潮涌动</div><div onclick="seekTo(69.25)"><span class="t">1:09.25</span>你懂我意 不用解释</div><div onclick="seekTo(73.41)"><span class="t">1:13.41</span><span class="tag">[Pre Chorus]</span>年末盘点 弹幕霸屏</div><div onclick="seekTo(75.60)"><span class="t">1:15.60</span>读懂弦外 暗号共鸣</div><div onclick="seekTo(79.75)"><span class="t">1:19.75</span>屏幕那头 轻轻一笑</div><div onclick="seekTo(82.20)"><span class="t">1:22.20</span>懂你意思 就足够了</div><div onclick="seekTo(86.25)"><span class="t">1:26.25</span><span class="tag">[Chorus]</span>懂你意思 敲弹幕呀</div><div onclick="seekTo(89.60)"><span class="t">1:29.60</span>下班路上 对上暗号</div><div onclick="seekTo(93.42)"><span class="t">1:33.42</span>地铁口吻 心领神会</div><div onclick="seekTo(96.96)"><span class="t">1:36.96</span>弹幕飞过 懂就对了</div><div onclick="seekTo(100.15)"><span class="t">1:40.15</span><span class="tag">[Bridge]</span>年度弹幕 是暗号啊</div><div onclick="seekTo(103.38)"><span class="t">1:43.38</span>600万次 在燃烧着</div><div onclick="seekTo(106.60)"><span class="t">1:46.60</span>你懂我懂 不用言说</div><div onclick="seekTo(109.98)"><span class="t">1:49.98</span>弹幕飞过 就是懂得</div><div onclick="seekTo(112.88)"><span class="t">1:52.88</span><span class="tag">[Outro]</span>懂你意思 年末了呀</div><div onclick="seekTo(113.68)"><span class="t">1:53.68</span>弹幕飞过 心照了呀</div><div onclick="seekTo(126.18)"><span class="t">2:06.18</span>你懂我懂 就足够了</div></div>
+  </div>
+
+  <div class="card">
+    <h2>📖 这个梗的来历</h2>
+    <div class="origin">12月23日公布的2026年度弹幕，全年发送超600万次、253万人刷过；读懂言外之意、对上脑洞解读时就敲这四个字，彼此心照不宣</div><div class="note">一句话版（视频号用）：年末年度弹幕盘点里火起来的一句暗号</div>
+  </div>
+
+  <div class="card">
+    <h2>📱 三平台发布清单</h2>
+    <div class="note">未找到发布清单（output/&lt;日期&gt;/social_publish_manifest.json）。</div>
+  </div>
+
+  <div class="card">
+    <h2>🛡 发布前门禁（阻断）</h2>
+    <span class="pill ok">✅ 通过</span><span class="pill">共 3 轮（第 1 轮 FAIL：G2 尾奏空窗：末句歌词后还有 29.6s 纯音乐（要求 ≤ 10.0s） → 修复后复跑通过）</span><div class="kv" style="margin-top:12px"><div><div class="k">结论</div><div class="v">通过</div></div><div><div class="k">G7 歌词召回率</div><div class="v">0.9436</div></div><div><div class="k">音频时长</div><div class="v">132.5 s</div></div><div><div class="k">正文字数</div><div class="v">299</div></div><div><div class="k">副歌次数</div><div class="v">2</div></div><div><div class="k">重复率</div><div class="v">0.0</div></div><div><div class="k">结尾判定</div><div class="v">OK</div></div><div><div class="k">尾奏空窗</div><div class="v">6.5 s</div></div><div><div class="k">末句时间</div><div class="v">126 s</div></div><div><div class="k">节奏档位</div><div class="v">E</div></div></div>
+  </div>
+
+  <div class="card">
+    <h2>🌐 发布后线上审计（软失败）</h2>
+    <span class="pill ok">FAIL 0</span><span class="pill warnc">WARN 61</span><div class="note">线上审计在发布之后跑，属软失败；WARN 多为历史欠账（无配图 / 同步可疑），不影响本次发布。</div>
+    <div class="kv" style="margin-top:12px"><div><div class="k">线上音频</div><div class="v">200 · 2,651,701 B</div></div><div><div class="k">线上封面</div><div class="v">200 · 130,616 B</div></div><div><div class="k">线上歌词</div><div class="v">200 · 1,252 B</div></div></div>
+  </div>
+
+  <footer>
+    由 make_workbench_page.py 自动生成 · 对应任务生成时间 20261224 00:00:00<br>
+    音频/封面/歌词走站点同源相对路径；MV 走图床外链（发布仓不含 videos/）
+  </footer>
+</div>
+<script>
+function seekTo(t){var a=document.getElementById('mainAudio');
+if(!a)return; a.currentTime=t; a.play();}
+function copyText(id,btn){var el=document.getElementById(id); if(!el)return;
+var txt=el.innerText;
+(navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject())
+ .then(function(){var o=btn.innerText;btn.innerText='已复制';setTimeout(function(){btn.innerText=o},1200);})
+ .catch(function(){var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);
+ ta.select();document.execCommand('copy');document.body.removeChild(ta);
+ var o=btn.innerText;btn.innerText='已复制';setTimeout(function(){btn.innerText=o},1200);});}
+</script>
+</body>
+</html>
