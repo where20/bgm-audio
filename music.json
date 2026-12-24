@@ -1,6 +1,16 @@
 {
   "playlist": [
     {
+      "id": "懂你意思_20261224",
+      "meme": "懂你意思",
+      "date": "2026-12-24",
+      "style": "Rock摇滚(E流行抒情,女声)",
+      "audio": "music/191_vocal_懂你意思_20261224.mp3",
+      "image": "images/191_cover_懂你意思_20261224.webp",
+      "lyrics": "lyrics/191_懂你意思_20261224.lrc",
+      "seq": 191
+    },
+    {
       "id": "不愧是在冰里冻了70年_20261223",
       "meme": "不愧是在冰里冻了70年",
       "date": "2026-12-23",
@@ -1896,8 +1906,8 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-23",
-    "totalSongs": 190,
+    "lastUpdated": "2026-12-24",
+    "totalSongs": 191,
     "description": "热梗歌词音乐播放列表 - 每天自动更新",
     "lyricsSynced": true,
     "lyricsStorage": "separate-lrc",
