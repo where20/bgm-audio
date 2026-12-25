@@ -1,6 +1,16 @@
 {
   "playlist": [
     {
+      "id": "午餐肉进行曲_20261225",
+      "meme": "午餐肉进行曲",
+      "date": "2026-12-25",
+      "style": "Pop流行(A慢热型,女声)",
+      "audio": "music/192_vocal_午餐肉进行曲_20261225.mp3",
+      "image": "images/192_cover_午餐肉进行曲_20261225.webp",
+      "lyrics": "lyrics/192_午餐肉进行曲_20261225.lrc",
+      "seq": 192
+    },
+    {
       "id": "懂你意思_20261224",
       "meme": "懂你意思",
       "date": "2026-12-24",
@@ -1906,8 +1916,8 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-24",
-    "totalSongs": 191,
+    "lastUpdated": "2026-12-25",
+    "totalSongs": 192,
     "description": "热梗歌词音乐播放列表 - 每天自动更新",
     "lyricsSynced": true,
     "lyricsStorage": "separate-lrc",
