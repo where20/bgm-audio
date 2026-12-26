@@ -1,6 +1,16 @@
 {
   "playlist": [
     {
+      "id": "宝贝疙瘩_20261226",
+      "meme": "宝贝疙瘩",
+      "date": "2026-12-26",
+      "style": "Rock摇滚(B中速型,男声)",
+      "audio": "music/193_vocal_宝贝疙瘩_20261226.mp3",
+      "image": "images/193_cover_宝贝疙瘩_20261226.webp",
+      "lyrics": "lyrics/193_宝贝疙瘩_20261226.lrc",
+      "seq": 193
+    },
+    {
       "id": "午餐肉进行曲_20261225",
       "meme": "午餐肉进行曲",
       "date": "2026-12-25",
@@ -1916,8 +1926,8 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-25",
-    "totalSongs": 192,
+    "lastUpdated": "2026-12-26",
+    "totalSongs": 193,
     "description": "热梗歌词音乐播放列表 - 每天自动更新",
     "lyricsSynced": true,
     "lyricsStorage": "separate-lrc",
