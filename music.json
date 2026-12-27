@@ -1,6 +1,16 @@
 {
   "playlist": [
     {
+      "id": "一人公司_20261227",
+      "meme": "一人公司",
+      "date": "2026-12-27",
+      "style": "Electronic电子(A慢热型,男声)",
+      "audio": "music/194_vocal_一人公司_20261227.mp3",
+      "image": "images/194_cover_一人公司_20261227.webp",
+      "lyrics": "lyrics/194_一人公司_20261227.lrc",
+      "seq": 194
+    },
+    {
       "id": "宝贝疙瘩_20261226",
       "meme": "宝贝疙瘩",
       "date": "2026-12-26",
@@ -1926,8 +1936,8 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-26",
-    "totalSongs": 193,
+    "lastUpdated": "2026-12-27",
+    "totalSongs": 194,
     "description": "热梗歌词音乐播放列表 - 每天自动更新",
     "lyricsSynced": true,
     "lyricsStorage": "separate-lrc",
