@@ -1,6 +1,16 @@
 {
   "playlist": [
     {
+      "id": "我羊你啊_20261228",
+      "meme": "我羊你啊",
+      "date": "2026-12-28",
+      "style": "Pop流行(E流行抒情,女声)",
+      "audio": "music/195_vocal_我羊你啊_20261228.mp3",
+      "image": "images/195_cover_我羊你啊_20261228.webp",
+      "lyrics": "lyrics/195_我羊你啊_20261228.lrc",
+      "seq": 195
+    },
+    {
       "id": "一人公司_20261227",
       "meme": "一人公司",
       "date": "2026-12-27",
@@ -1936,8 +1946,8 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-27",
-    "totalSongs": 194,
+    "lastUpdated": "2026-12-28",
+    "totalSongs": 195,
     "description": "热梗歌词音乐播放列表 - 每天自动更新",
     "lyricsSynced": true,
     "lyricsStorage": "separate-lrc",
