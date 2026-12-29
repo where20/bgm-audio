@@ -1,6 +1,16 @@
 {
   "playlist": [
     {
+      "id": "唐宋好声音_20261229",
+      "meme": "唐宋好声音",
+      "date": "2026-12-29",
+      "style": "City-Pop都市(D渐进型,男声)",
+      "audio": "music/196_vocal_唐宋好声音_20261229.mp3",
+      "image": "images/196_cover_唐宋好声音_20261229.webp",
+      "lyrics": "lyrics/196_唐宋好声音_20261229.lrc",
+      "seq": 196
+    },
+    {
       "id": "我羊你啊_20261228",
       "meme": "我羊你啊",
       "date": "2026-12-28",
@@ -1946,8 +1956,8 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-28",
-    "totalSongs": 195,
+    "lastUpdated": "2026-12-29",
+    "totalSongs": 196,
     "description": "热梗歌词音乐播放列表 - 每天自动更新",
     "lyricsSynced": true,
     "lyricsStorage": "separate-lrc",
