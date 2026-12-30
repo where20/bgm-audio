@@ -1,6 +1,16 @@
 {
   "playlist": [
     {
+      "id": "飞马事变_20261230",
+      "meme": "飞马事变",
+      "date": "2026-12-30",
+      "style": "Indie独立(C波浪型,女声)",
+      "audio": "music/197_vocal_飞马事变_20261230.mp3",
+      "image": "images/197_cover_飞马事变_20261230.webp",
+      "lyrics": "lyrics/197_飞马事变_20261230.lrc",
+      "seq": 197
+    },
+    {
       "id": "唐宋好声音_20261229",
       "meme": "唐宋好声音",
       "date": "2026-12-29",
@@ -1956,8 +1966,8 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-29",
-    "totalSongs": 196,
+    "lastUpdated": "2026-12-30",
+    "totalSongs": 197,
     "description": "热梗歌词音乐播放列表 - 每天自动更新",
     "lyricsSynced": true,
     "lyricsStorage": "separate-lrc",
