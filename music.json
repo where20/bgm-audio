@@ -1,6 +1,16 @@
 {
   "playlist": [
     {
+      "id": "苦瓜大王_20261231",
+      "meme": "苦瓜大王",
+      "date": "2026-12-31",
+      "style": "City-Pop都市(E流行抒情,女声)",
+      "audio": "",
+      "image": "",
+      "lyrics": "lyrics/198_苦瓜大王_20261231.lrc",
+      "seq": 198
+    },
+    {
       "id": "飞马事变_20261230",
       "meme": "飞马事变",
       "date": "2026-12-30",
@@ -1966,8 +1976,8 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-30",
-    "totalSongs": 197,
+    "lastUpdated": "2026-12-31",
+    "totalSongs": 198,
     "description": "热梗歌词音乐播放列表 - 每天自动更新",
     "lyricsSynced": true,
     "lyricsStorage": "separate-lrc",
